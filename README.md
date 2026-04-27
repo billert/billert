@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi, I'm Owen 👋
+I'm an incoming software engineering intern at Google. I go to Texas A&M.
 
 <!--
 **billert/billert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
